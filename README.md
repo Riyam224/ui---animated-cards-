@@ -1,16 +1,60 @@
-# meal_anim
+# 🍔 Flutter Food Delivery App
 
-A new Flutter project.
+This is a **Flutter Food Delivery App UI** inspired design, featuring a modern and clean interface.
 
-## Getting Started
+## 📸 Screenshot
 
-This project is a starting point for a Flutter application.
+![App Screenshot](app_screenshot.png)
 
-A few resources to get you started if this is your first Flutter project:
+## 🚀 Features
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Custom top app bar with profile section
+- Search bar with shadow and rounded corners
+- Category icons with different background colors
+- Food cards with pop-out images
+- Animated interactions when clicking on food items
+- Bottom navigation bar with a central floating icon
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🛠 Tech Stack
+
+- **Flutter** (UI framework)
+- **Dart** (programming language)
+
+## 📂 Project Structure
+
+```plaintext
+lib/
+ ├── main.dart
+ ├── widgets/
+ ├── models/
+ └── screens/
+```
+
+## 📦 Installation
+
+1. Clone this repository:
+
+   ```bash
+   git clone https://github.com/yourusername/flutter-food-app.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd flutter-food-app
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   flutter pub get
+   ```
+
+4. Run the app:
+
+   ```bash
+   flutter run
+   ```
+
+---
+Made with ❤️ using Flutter.
