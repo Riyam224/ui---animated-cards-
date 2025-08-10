@@ -3,8 +3,7 @@
 This is a **Flutter Food Delivery App UI** inspired design, featuring a modern and clean interface.
 
 ## 📸 Screenshot
-
-![App Screenshot](<img width="1179" height="2556" alt="Image" src="https://github.com/user-attachments/assets/60460b09-49c9-49dc-a4a7-4e0bac671304" />)
+<img width="1179" height="2556" alt="Image" src="https://github.com/user-attachments/assets/60460b09-49c9-49dc-a4a7-4e0bac671304" />
 
 ## 🚀 Features
 
